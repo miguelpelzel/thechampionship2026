@@ -6,12 +6,9 @@
 4. En el navegador: abrí la app y hacé **Ctrl+Shift+R** (o en móvil: Settings > Clear Cache)
    para forzar que el browser descarte la cache del service worker
 
-## Versión actual: v122
+## Versión actual: v225
 
 Cambios incluidos:
-- Fix bounce-back al entrar a Etapa 2 (window._userNavigated flag)
-- Resultados E2 copas en historial de jugadores
-- Resultados E2 copas persisten en Firebase
-- PDF dinámico desde vista previa
-- Ranking con puntos E2
-
+- Las 4 etapas figuran como FINALIZADA (también el cartel del encabezado al entrar)
+- Nueva imagen de inicio: afiche The Championship 2027
+- Nueva hoja "Campeones": todos los campeones por año, etapa y categoría (2024-2026)
